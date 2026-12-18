@@ -27,7 +27,8 @@
 
   /* ---------- contact links ---------- */
   document.querySelectorAll("[data-cfg-href]").forEach(function (a) {
-    a.href = a.dataset.cfgHref === "tel" ? "tel:+" + CFG.phone : waBase;
+    var k = a.dataset.cfgHref;
+    a.href = k === "tel" ? "tel:+" + CFG.phone : k === "maps" ? CFG.mapsUrl : k === "mail" ? "mailto:" + CFG.email : waBase;
   });
   function fillConfig() {
     document.querySelectorAll("[data-cfg]").forEach(function (el) {

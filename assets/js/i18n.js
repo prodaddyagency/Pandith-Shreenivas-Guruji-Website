@@ -3,11 +3,20 @@
       phone / whatsapp: digits with country code, no spaces (e.g. "919876543210")
    ========================================================= */
 window.SITE_CONFIG = {
-  phone: "910000000000",
-  whatsapp: "910000000000",
-  phoneLabel: "+91 00000 00000",
-  waLabel: "+91 00000 00000",
-  address: { en: "Address to be updated", te: "చిరునామా త్వరలో", kn: "ವಿಳಾಸ ಶೀಘ್ರದಲ್ಲಿ" },
+  // from Guruji's Udyam registration (18 Dec 2026)
+  phone: "917676874518",
+  whatsapp: "917676874518",
+  phoneLabel: "+91 76768 74518",
+  waLabel: "+91 76768 74518",
+  email: "pandithshreenivasguruji@gmail.com",
+  address: {
+    en: "1-78, Temple Street, Sivapura, Channarayapatna, Hassan, Karnataka 573225",
+    te: "1-78, టెంపుల్ స్ట్రీట్, శివపుర, చన్నరాయపట్న, హాసన్, కర్ణాటక 573225",
+    kn: "1-78, ಟೆಂಪಲ್ ಸ್ಟ್ರೀಟ್, ಶಿವಪುರ, ಚನ್ನರಾಯಪಟ್ಟಣ, ಹಾಸನ, ಕರ್ನಾಟಕ 573225"
+  },
+  // used by the build for Google (schema.org PostalAddress)
+  postal: { street: "1-78, Temple Street, Sivapura", city: "Channarayapatna", district: "Hassan", region: "Karnataka", pin: "573225" },
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sivapura%2C+Channarayapatna%2C+Hassan%2C+Karnataka+573225",
   hours: { en: "Every day · 9:00 AM – 9:00 PM", te: "ప్రతిరోజూ · ఉదయం 9 – రాత్రి 9", kn: "ಪ್ರತಿದಿನ · ಬೆಳಿಗ್ಗೆ 9 – ರಾತ್ರಿ 9" }
 };
 
@@ -90,7 +99,7 @@ window.I18N = {
     q4: "Is my consultation confidential?", a4: "Completely. Your details and your questions stay between you and Guruji.",
     contact_eyebrow: "Contact", contact_title: "Speak to <em>Guruji</em>.",
     contact_sub: "Call, or send your question on WhatsApp with your birth details.",
-    lbl_phone: "Phone", lbl_wa: "WhatsApp", lbl_addr: "Address", lbl_hours: "Timings",
+    lbl_phone: "Phone", lbl_wa: "WhatsApp", lbl_addr: "Address", lbl_hours: "Timings", lbl_email: "Email",
     form_title: "Send your question", f_name: "Your name", f_phone: "Phone number", f_topic: "Topic",
     f_date: "Date of birth", f_time: "Time of birth", f_place: "Place of birth", f_q: "Your question",
     f_send: "Send on WhatsApp", f_note: "Your details stay private. Opens WhatsApp with your message ready.",
@@ -103,7 +112,7 @@ window.I18N = {
     st_ap: "Andhra Pradesh", st_ts: "Telangana", st_ka: "Karnataka",
     c_ap: "Vijayawada · Visakhapatnam · Guntur · Tirupati · Nellore · Kurnool · Rajahmundry · Kakinada · Anantapur · Kadapa",
     c_ts: "Hyderabad · Secunderabad · Warangal · Karimnagar · Khammam · Nizamabad · Mahbubnagar · Nalgonda",
-    c_ka: "Bengaluru · Mysuru · Mangaluru · Hubballi-Dharwad · Ballari · Raichur · Kalaburagi · Belagavi · Shivamogga",
+    c_ka: "Hassan · Channarayapatna · Bengaluru · Mysuru · Mangaluru · Hubballi-Dharwad · Ballari · Raichur · Kalaburagi · Belagavi · Shivamogga",
     q5: "Can I consult from Andhra Pradesh, Telangana or Karnataka?", a5: "Yes. Guruji consults in Telugu, Kannada and English — in person, or by phone and WhatsApp from any town or city."
   },
 
@@ -157,7 +166,7 @@ window.I18N = {
     q4: "నా వివరాలు గోప్యంగా ఉంటాయా?", a4: "పూర్తిగా. మీ వివరాలు, మీ ప్రశ్నలు మీకు, గురూజీకి మధ్యే ఉంటాయి.",
     contact_eyebrow: "సంప్రదించండి", contact_title: "<em>గురూజీ</em>తో మాట్లాడండి.",
     contact_sub: "కాల్ చేయండి, లేదా మీ జన్మ వివరాలతో వాట్సాప్‌లో మీ ప్రశ్న పంపండి.",
-    lbl_phone: "ఫోన్", lbl_wa: "వాట్సాప్", lbl_addr: "చిరునామా", lbl_hours: "సమయాలు",
+    lbl_phone: "ఫోన్", lbl_wa: "వాట్సాప్", lbl_addr: "చిరునామా", lbl_hours: "సమయాలు", lbl_email: "ఈమెయిల్",
     form_title: "మీ ప్రశ్న పంపండి", f_name: "మీ పేరు", f_phone: "ఫోన్ నంబర్", f_topic: "విషయం",
     f_date: "పుట్టిన తేదీ", f_time: "పుట్టిన సమయం", f_place: "పుట్టిన ఊరు", f_q: "మీ ప్రశ్న",
     f_send: "వాట్సాప్‌లో పంపండి", f_note: "మీ వివరాలు గోప్యంగా ఉంటాయి. మెసేజ్ సిద్ధంగా వాట్సాప్ ఓపెన్ అవుతుంది.",
@@ -170,7 +179,7 @@ window.I18N = {
     st_ap: "ఆంధ్రప్రదేశ్", st_ts: "తెలంగాణ", st_ka: "కర్ణాటక",
     c_ap: "విజయవాడ · విశాఖపట్నం · గుంటూరు · తిరుపతి · నెల్లూరు · కర్నూలు · రాజమండ్రి · కాకినాడ · అనంతపురం · కడప",
     c_ts: "హైదరాబాద్ · సికింద్రాబాద్ · వరంగల్ · కరీంనగర్ · ఖమ్మం · నిజామాబాద్ · మహబూబ్‌నగర్ · నల్గొండ",
-    c_ka: "బెంగళూరు · మైసూరు · మంగళూరు · హుబ్బళ్లి-ధార్వాడ్ · బళ్లారి · రాయచూరు · కలబురగి · బెళగావి · శివమొగ్గ",
+    c_ka: "హాసన్ · చన్నరాయపట్న · బెంగళూరు · మైసూరు · మంగళూరు · హుబ్బళ్లి-ధార్వాడ్ · బళ్లారి · రాయచూరు · కలబురగి · బెళగావి · శివమొగ్గ",
     q5: "ఆంధ్ర, తెలంగాణ, కర్ణాటక నుంచి సంప్రదించవచ్చా?", a5: "అవును. గురూజీ తెలుగు, కన్నడ, ఇంగ్లీష్‌లో మాట్లాడతారు — నేరుగా, లేదా ఏ ఊరి నుంచైనా ఫోన్, వాట్సాప్ ద్వారా."
   },
 
@@ -224,7 +233,7 @@ window.I18N = {
     q4: "ನನ್ನ ವಿವರಗಳು ಗೌಪ್ಯವಾಗಿರುತ್ತವೆಯೇ?", a4: "ಖಂಡಿತ. ನಿಮ್ಮ ವಿವರ ಮತ್ತು ಪ್ರಶ್ನೆಗಳು ನಿಮ್ಮ ಮತ್ತು ಗುರೂಜಿಯವರ ನಡುವೆ ಮಾತ್ರ ಇರುತ್ತವೆ.",
     contact_eyebrow: "ಸಂಪರ್ಕಿಸಿ", contact_title: "<em>ಗುರೂಜಿ</em>ಯವರೊಂದಿಗೆ ಮಾತನಾಡಿ.",
     contact_sub: "ಕರೆ ಮಾಡಿ, ಅಥವಾ ನಿಮ್ಮ ಜನ್ಮ ವಿವರಗಳೊಂದಿಗೆ ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಪ್ರಶ್ನೆ ಕಳುಹಿಸಿ.",
-    lbl_phone: "ಫೋನ್", lbl_wa: "ವಾಟ್ಸಾಪ್", lbl_addr: "ವಿಳಾಸ", lbl_hours: "ಸಮಯ",
+    lbl_phone: "ಫೋನ್", lbl_wa: "ವಾಟ್ಸಾಪ್", lbl_addr: "ವಿಳಾಸ", lbl_hours: "ಸಮಯ", lbl_email: "ಇಮೇಲ್",
     form_title: "ನಿಮ್ಮ ಪ್ರಶ್ನೆ ಕಳುಹಿಸಿ", f_name: "ನಿಮ್ಮ ಹೆಸರು", f_phone: "ಫೋನ್ ಸಂಖ್ಯೆ", f_topic: "ವಿಷಯ",
     f_date: "ಹುಟ್ಟಿದ ದಿನಾಂಕ", f_time: "ಹುಟ್ಟಿದ ಸಮಯ", f_place: "ಹುಟ್ಟಿದ ಸ್ಥಳ", f_q: "ನಿಮ್ಮ ಪ್ರಶ್ನೆ",
     f_send: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಕಳುಹಿಸಿ", f_note: "ನಿಮ್ಮ ವಿವರಗಳು ಗೌಪ್ಯವಾಗಿರುತ್ತವೆ. ಸಂದೇಶ ಸಿದ್ಧವಾಗಿ ವಾಟ್ಸಾಪ್ ತೆರೆಯುತ್ತದೆ.",
@@ -237,7 +246,7 @@ window.I18N = {
     st_ap: "ಆಂಧ್ರಪ್ರದೇಶ", st_ts: "ತೆಲಂಗಾಣ", st_ka: "ಕರ್ನಾಟಕ",
     c_ap: "ವಿಜಯವಾಡ · ವಿಶಾಖಪಟ್ಟಣ · ಗುಂಟೂರು · ತಿರುಪತಿ · ನೆಲ್ಲೂರು · ಕರ್ನೂಲು · ರಾಜಮಂಡ್ರಿ · ಕಾಕಿನಾಡ · ಅನಂತಪುರ · ಕಡಪ",
     c_ts: "ಹೈದರಾಬಾದ್ · ಸಿಕಂದರಾಬಾದ್ · ವರಂಗಲ್ · ಕರೀಂನಗರ · ಖಮ್ಮಂ · ನಿಜಾಮಾಬಾದ್ · ಮಹಬೂಬ್‌ನಗರ · ನಲ್ಗೊಂಡ",
-    c_ka: "ಬೆಂಗಳೂರು · ಮೈಸೂರು · ಮಂಗಳೂರು · ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ · ಬಳ್ಳಾರಿ · ರಾಯಚೂರು · ಕಲಬುರಗಿ · ಬೆಳಗಾವಿ · ಶಿವಮೊಗ್ಗ",
+    c_ka: "ಹಾಸನ · ಚನ್ನರಾಯಪಟ್ಟಣ · ಬೆಂಗಳೂರು · ಮೈಸೂರು · ಮಂಗಳೂರು · ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ · ಬಳ್ಳಾರಿ · ರಾಯಚೂರು · ಕಲಬುರಗಿ · ಬೆಳಗಾವಿ · ಶಿವಮೊಗ್ಗ",
     q5: "ಕರ್ನಾಟಕ, ಆಂಧ್ರ, ತೆಲಂಗಾಣದಿಂದ ಸಮಾಲೋಚಿಸಬಹುದೇ?", a5: "ಹೌದು. ಗುರೂಜಿ ಕನ್ನಡ, ತೆಲುಗು ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಮಾತನಾಡುತ್ತಾರೆ — ನೇರವಾಗಿ, ಅಥವಾ ಯಾವುದೇ ಊರಿನಿಂದ ಫೋನ್, ವಾಟ್ಸಾಪ್ ಮೂಲಕ."
   }
 };
