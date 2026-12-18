@@ -287,10 +287,13 @@ html[lang="te"] .faq__list summary { font-weight: 400; }
 .contact__in { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 80px; align-items: start; }
 .contact__sub { color: rgba(251, 247, 239, .72); font-size: 18px; margin: 18px 0 36px; }
 .info { list-style: none; padding: 0; margin: 0; }
-.info li { display: grid; grid-template-columns: 120px 1fr; gap: 18px; padding: 20px 0; border-top: 1px solid rgba(227, 194, 122, .2); align-items: baseline; }
-.info span { font: 500 12px/1 var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--gold-lt); }
+.info li { display: grid; grid-template-columns: 120px 1fr; gap: 18px; padding: 18px 0; border-top: 1px solid rgba(227, 194, 122, .2); align-items: baseline; }
+.info span { font: 600 12px/1 var(--body); letter-spacing: .2em; text-transform: uppercase; color: rgba(251, 247, 239, .6); }
 html[lang="te"] .info span, html[lang="kn"] .info span { letter-spacing: .02em; font-size: 15px; }
-.info a, .info b { font: 500 21px/1.4 var(--head); }
+/* contact values: clean sans-serif, high contrast, easy to read */
+.info a, .info b { font: 500 18px/1.55 var(--body); color: #FBF7EF; letter-spacing: .01em; }
+.info a[data-cfg-href="tel"], .info a[data-cfg-href="wa"] { font-size: 22px; font-weight: 600; letter-spacing: .03em; color: var(--gold-lt); font-variant-numeric: tabular-nums; }
+.info a[data-cfg-href="maps"] { text-decoration: underline; text-decoration-color: rgba(227, 194, 122, .45); text-underline-offset: 4px; }
 html[lang="te"] .info b { font-weight: 400; }
 .info a:hover { color: var(--gold-lt); }
 .form { background: var(--ivory); color: var(--ink); padding: 46px; border-radius: 6px; border-top: 3px solid var(--gold); box-shadow: 0 50px 90px -50px rgba(0, 0, 0, .9); }
@@ -410,3 +413,6 @@ html[lang="kn"] .ftr__big { font-family: "Baloo Tamma 2", serif; font-size: clam
 .nf__in { max-width: 560px; display: grid; justify-items: center; gap: 22px; }
 .nf__in p { color: var(--ink-2); }
 .nf__links { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+/* long email / address wrap on phones */
+.info a, .info b { overflow-wrap: anywhere; }
