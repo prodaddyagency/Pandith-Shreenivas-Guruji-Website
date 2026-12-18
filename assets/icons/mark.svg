@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Pandith Shreenivas Guruji mark: Guruji's own tilak — turmeric band with a kumkum dot — inside a circle -->
+  <circle cx="32" cy="32" r="30" fill="#161210"/>
+  <rect x="12" y="25" width="40" height="13" rx="6.5" fill="#E8A317"/>
+  <circle cx="32" cy="31.5" r="4.2" fill="#C8281E"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#E8A317" stroke-width="1.2" stroke-opacity=".55"/>
+</svg>
