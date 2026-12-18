@@ -1,18 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://pandithshreenivasguruji.com/</loc><lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pandithshreenivasguruji.com/"/>
-    <xhtml:link rel="alternate" hreflang="te" href="https://pandithshreenivasguruji.com/te/"/>
-    <xhtml:link rel="alternate" hreflang="kn" href="https://pandithshreenivasguruji.com/kn/"/>
-  </url>
-  <url><loc>https://pandithshreenivasguruji.com/te/</loc><lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pandithshreenivasguruji.com/"/>
-    <xhtml:link rel="alternate" hreflang="te" href="https://pandithshreenivasguruji.com/te/"/>
-    <xhtml:link rel="alternate" hreflang="kn" href="https://pandithshreenivasguruji.com/kn/"/>
-  </url>
-  <url><loc>https://pandithshreenivasguruji.com/kn/</loc><lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pandithshreenivasguruji.com/"/>
-    <xhtml:link rel="alternate" hreflang="te" href="https://pandithshreenivasguruji.com/te/"/>
-    <xhtml:link rel="alternate" hreflang="kn" href="https://pandithshreenivasguruji.com/kn/"/>
   </url>
 </urlset>
